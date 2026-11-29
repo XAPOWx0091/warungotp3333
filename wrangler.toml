@@ -1,5 +1,12 @@
-name = "warungotp"
+name = "warungotp3333"
+main = "worker.js"
 compatibility_date = "2026-11-28"
 
 [assets]
 directory = "./"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[[kv_namespaces]]
+binding = "USERS"
+id = "0935f993d8154511b9c586f1286bd55c"
